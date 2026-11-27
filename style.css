@@ -380,7 +380,8 @@ button:focus-visible {
 
 .footer-links {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 12px 24px;
 }
 
 .footer-links a:hover {
@@ -407,6 +408,11 @@ button:focus-visible {
 
   .brand-logo {
     height: 30px;
+  }
+
+  .nav {
+    gap: 14px;
+    font-size: 0.9rem;
   }
 
   .game-card {
